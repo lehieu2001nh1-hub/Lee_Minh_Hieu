@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Lê Minh Hiếu 12C1</title>
+<style>
+:root {
+  --plum:#57264f;
+  --rose:#c66b91;
+  --pink:#f8e5ef;
+  --white:#fff;
+  --text:#443443;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,sans-serif;
+  color:var(--text);
+  background:#fff8fc;
+}
+nav{
+  position:sticky;top:0;z-index:10;
+  background:#fff;
+  padding:15px;
+  box-shadow:0 3px 15px #57264f18;
+}
+.nav-inner{
+  max-width:1150px;margin:auto;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;flex-wrap:wrap;
+}
+.logo{font-weight:bold;color:var(--plum);font-size:20px}
+nav a{color:var(--plum);text-decoration:none;font-size:13px;font-weight:bold}
+.links{display:flex;gap:15px;flex-wrap:wrap}
+.container{width:90%;max-width:1100px;margin:auto}
+.hero{
+  min-height:570px;
+  display:grid;grid-template-columns:1.2fr .8fr;
+  align-items:center;gap:40px;padding:65px 0;
+}
+.hero h1{font-size:55px;color:var(--plum);line-height:1.15}
+.hero h1 span{color:var(--rose)}
+.hero p{line-height:1.8;color:#756777}
+.hero img{
+  width:100%;height:430px;object-fit:cover;
+  border-radius:30px;border:7px solid white;
+  box-shadow:0 15px 35px #57264f25;
+}
+.btn{
+  display:inline-block;padding:13px 22px;
+  background:var(--plum);color:white;
+  border-radius:30px;text-decoration:none;
+}
+section{padding:65px 0}
+.heading{text-align:center;margin-bottom:35px}
+.heading small{color:var(--rose);font-weight:bold;letter-spacing:2px}
+.heading h2{font-size:35px;color:var(--plum);margin:12px}
+.heading p{color:#807181;line-height:1.7}
+.grid{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:22px;
+}
+.card{
+  background:white;border-radius:20px;overflow:hidden;
+  box-shadow:0 8px 25px #57264f12;
+  transition:.3s;
+}
+.card:hover{transform:translateY(-8px);box-shadow:0 15px 30px #57264f25}
+.card img{
+  width:100%;height:220px;object-fit:cover;display:block;
+}
+.card-content{padding:18px}
+.card h3{color:var(--plum);margin-top:0}
+.card p{font-size:14px;line-height:1.7;color:#756777}
+.about{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:30px;align-items:center;
+}
+.about img{width:100%;height:350px;object-fit:cover;border-radius:22px}
+.about p{line-height:1.9;color:#756777}
+.skills{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:18px;
+}
+.skill{
+  display:flex;gap:15px;align-items:center;
+  background:white;padding:15px;border-radius:17px;
+  box-shadow:0 5px 18px #57264f12;
+}
+.skill img{width:100px;height:85px;object-fit:cover;border-radius:12px}
+.skill h3{color:var(--plum);font-size:16px}
+.skill p{font-size:13px;color:#756777}
+.notice{
+  background:var(--pink);padding:17px;
+  border-radius:12px;margin-top:20px;line-height:1.7;
+}
+footer{
+  background:var(--plum);color:white;
+  padding:35px;text-align:center;line-height:1.8;
+}
+@media(max-width:750px){
+  .hero,.about{grid-template-columns:1fr;text-align:center}
+  .hero h1{font-size:40px}
+  .hero img{height:350px;max-width:400px}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .skills{grid-template-columns:1fr}
+  .links{gap:10px}
+}
+@media(max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .card img{height:210px}
+  .heading h2{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="nav-inner">
+  <div class="logo">HIẾU.PORTFOLIO</div>
+  <div class="links">
+    <a href="#about">Giới thiệu</a>
+    <a href="#education">Học vấn</a>
+    <a href="#achievements">Thành tích</a>
+    <a href="#skills">Kỹ năng</a>
+    <a href="#projects">Dự án</a>
+    <a href="#future">Mục tiêu</a>
+    <a href="#career">Nghề nghiệp</a>
+  </div>
+</div>
+</nav>
+
+<header class="container hero">
+<div>
+  <p>PORTFOLIO CÁ NHÂN | LỚP 12C1</p>
+  <h1>Xin chào!<br>Mình là <span>Lê Minh Hiếu</span></h1>
+  <p>Chào mừng bạn đến với portfolio cá nhân của mình. Đây là nơi giới thiệu bản thân, hành trình học tập, kỹ năng, dự án và những mục tiêu trong tương lai.</p>
+  <a class="btn" href="#about">Khám phá ngay</a>
+</div>
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=900" alt="Ảnh đại diện">
+</header>
+
+<section id="about">
+<div class="container">
+<div class="heading">
+<small>01 · ABOUT ME</small>
+<h2>Giới thiệu bản thân</h2>
+<p>Tìm hiểu về bản thân, sở thích và những điều mình yêu thích.</p>
+</div>
+<div class="about">
+<img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=900" alt="Chân dung">
+<div>
+<h2 style="color:#57264f">Xin chào, mình là Hiếu!</h2>
+<p>Mình hiện là học sinh lớp 12C1. Mình luôn mong muốn học hỏi thêm kiến thức mới, phát triển bản thân và tích lũy những trải nghiệm có ích.</p>
+<p>Mình quan tâm đến công nghệ, sáng tạo, học tập và những hoạt động giúp bản thân ngày càng tự tin hơn.</p>
+</div>
+</div>
+<div class="grid" style="margin-top:25px">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=800" alt="Sở thích">
+<div class="card-content"><h3>Sở thích</h3><p>Những hoạt động sáng tạo và khám phá điều mới.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800" alt="Bạn bè">
+<div class="card-content"><h3>Hoạt động</h3><p>Giao lưu, học hỏi và chia sẻ cùng mọi người.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800" alt="Kỷ niệm">
+<div class="card-content"><h3>Kỷ niệm</h3><p>Lưu giữ những khoảnh khắc đáng nhớ.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="education">
+<div class="container">
+<div class="heading">
+<small>02 · EDUCATION</small>
+<h2>Học vấn</h2>
+<p>Hành trình học tập và phát triển kiến thức.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800" alt="Sách vở">
+<div class="card-content"><h3>Sách vở</h3><p>Đọc sách và tích lũy kiến thức mỗi ngày.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800" alt="Trường học">
+<div class="card-content"><h3>Trường học</h3><p>Môi trường học tập và rèn luyện bản thân.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800" alt="Góc học tập">
+<div class="card-content"><h3>Góc học tập</h3><p>Không gian tập trung và sáng tạo.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="achievements">
+<div class="container">
+<div class="heading">
+<small>03 · ACHIEVEMENTS</small>
+<h2>Thành tích & hoạt động</h2>
+<p>Thư viện lưu giữ những dấu mốc học tập và hoạt động thực tế.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?w=800" alt="Giấy khen">
+<div class="card-content"><h3>Giấy khen</h3><p>Thay bằng hình ảnh giấy khen thật của bản thân.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800" alt="Chứng nhận">
+<div class="card-content"><h3>Chứng nhận</h3><p>Trưng bày chứng nhận và kết quả học tập thực tế.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=800" alt="Hoạt động">
+<div class="card-content"><h3>Hoạt động</h3><p>Hình ảnh hoạt động ngoại khóa và trải nghiệm.</p></div>
+</div>
+</div>
+<div class="notice">Lưu ý: Chỉ đăng tải thành tích và chứng nhận có thật. Hình ảnh minh họa không phải giấy khen của cá nhân.</div>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+<div class="heading">
+<small>04 · SKILLS</small>
+<h2>Kỹ năng</h2>
+<p>Những kỹ năng mình đang học hỏi và rèn luyện.</p>
+</div>
+<div class="skills">
+<div class="skill">
+<img src="https://images.unsplash.com/photo-1543109740-4bdb38fda756?w=500" alt="Ngoại ngữ">
+<div><h3>Ngoại ngữ</h3><p>Học từ vựng, luyện nghe và giao tiếp.</p></div>
+</div>
+<div class="skill">
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500" alt="Tin học">
+<div><h3>Tin học</h3><p>Sử dụng công nghệ và công cụ văn phòng.</p></div>
+</div>
+<div class="skill">
+<img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=500" alt="Giao tiếp">
+<div><h3>Giao tiếp</h3><p>Lắng nghe và trình bày ý tưởng.</p></div>
+</div>
+<div class="skill">
+<img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?w=500" alt="Làm việc nhóm">
+<div><h3>Làm việc nhóm</h3><p>Phối hợp và hỗ trợ các thành viên.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+<div class="heading">
+<small>05 · PROJECTS</small>
+<h2>Dự án cá nhân</h2>
+<p>Những sản phẩm và bài tập mình đã thực hiện.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" alt="Dự án">
+<div class="card-content"><h3>Dự án cá nhân</h3><p>Giới thiệu ý tưởng và kết quả thực hiện.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800" alt="Bài tập">
+<div class="card-content"><h3>Bài tập lớn</h3><p>Những sản phẩm học tập đáng chú ý.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="Sản phẩm">
+<div class="card-content"><h3>Sản phẩm công nghệ</h3><p>Website, thiết kế và sản phẩm sáng tạo.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="future">
+<div class="container">
+<div class="heading">
+<small>06 · FUTURE GOALS</small>
+<h2>Mục tiêu tương lai</h2>
+<p>Những dự định và hướng đi mình mong muốn theo đuổi.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1538485399081-7191377e8241?w=800" alt="Hàn Quốc">
+<div class="card-content"><h3>Du học Hàn Quốc</h3><p>Tìm hiểu văn hóa, ngôn ngữ và giáo dục Hàn Quốc.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=800" alt="Đại học">
+<div class="card-content"><h3>Trường đại học</h3><p>Tìm hiểu các trường và ngành học phù hợp.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800" alt="Học bổng">
+<div class="card-content"><h3>Học bổng</h3><p>Chuẩn bị kiến thức và hồ sơ để tìm kiếm cơ hội.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800" alt="Mục tiêu">
+<div class="card-content"><h3>Mục tiêu cá nhân</h3><p>Phát triển bản thân và xây dựng kế hoạch tương lai.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" alt="Định hướng">
+<div class="card-content"><h3>Định hướng nghề nghiệp</h3><p>Khám phá ngành nghề phù hợp với bản thân.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=800" alt="Kế hoạch">
+<div class="card-content"><h3>Kế hoạch tương lai</h3><p>Kiên trì từng bước để đạt được mục tiêu.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="career">
+<div class="container">
+<div class="heading">
+<small>07 · CAREER</small>
+<h2>Tìm kiếm việc làm</h2>
+<p>Tìm hiểu môi trường làm việc và lĩnh vực nghề nghiệp quan tâm.</p>
+</div>
+<div class="grid">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800" alt="Văn phòng">
+<div class="card-content"><h3>Môi trường làm việc</h3><p>Không gian chuyên nghiệp và tích cực.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800" alt="Công nghệ">
+<div class="card-content"><h3>Ngành nghề quan tâm</h3><p>Khám phá lĩnh vực công nghệ và sáng tạo.</p></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800" alt="Kỹ năng nghề nghiệp">
+<div class="card-content"><h3>Kỹ năng nghề nghiệp</h3><p>Rèn luyện chuyên môn, trách nhiệm và hợp tác.</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<strong>LÊ MINH HIẾU | LỚP 12C1</strong>
+<p>Portfolio cá nhân - Học hỏi hôm nay, phát triển ngày mai.</p>
+</footer>
+</body>
+</html>
